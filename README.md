@@ -1,2 +1,2 @@
 # Employee-Management-System-using-Java-and-SQL
-I worked on a basic Employee Management System using Java and SQL. The purpose of the project was to manage employee information such as employee ID, name, department and salary. I implemented CRUD operations such as adding, viewing, updating and deleting employees.
+I worked on a basic Employee Management System using Java and SQL. The purpose of the project was to manage employee information such as employee ID, name, department and salary. I implemented CRUD operations such as adding, viewing, updating and deleting employees. I used Java for the application logic and SQL for storing and retrieving employee data. Through this project, I practiced OOP concepts, collections, SQL queries and exception handling.
